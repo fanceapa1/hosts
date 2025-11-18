@@ -1,0 +1,1 @@
+Acest repository contine doua scripturi dezvoltate la laboratorul de ITBI
